@@ -10,3 +10,55 @@ html > body[data-scroll-locked] {
   margin-right: 0px !important;
   --removed-body-scroll-bar-size: 0px !important;
 }
+
+/* Original paper figures: preserve the original white canvas, tightly framed. */
+.paper-figure {
+  margin: 2rem 0;
+}
+
+.paper-figure-narrow {
+  max-width: 620px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.paper-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #ffffff;
+  border: 1px solid var(--color-fd-border);
+  border-radius: 0.5rem;
+  box-shadow: 0 1px 2px rgb(0 0 0 / 0.04);
+}
+
+html.dark .paper-figure img {
+  border-color: #3f3f46;
+  box-shadow: 0 1px 2px rgb(0 0 0 / 0.3);
+}
+
+.paper-figure figcaption {
+  margin-top: 0.7rem;
+  text-align: center;
+  font-size: 0.9rem;
+  line-height: 1.7;
+  color: var(--color-fd-muted-foreground);
+}
+
+/* Keep wide result tables within the article column. */
+.prose table th,
+.prose table td {
+  padding-left: 0.4rem;
+  padding-right: 0.4rem;
+}
+
+/* Keep short row labels (e.g. 论文标题) from collapsing one character per line. */
+.prose table th:first-child,
+.prose table td:first-child {
+  min-width: 5.5em;
+}
+
+/* Display equations rendered by KaTeX. */
+.prose .katex-display {
+  margin-block: 1.25rem;
+}

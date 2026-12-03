@@ -1,0 +1,7 @@
+{
+  "title": "论文精读",
+  "description": "具身智能与大模型论文深度解读",
+  "defaultOpen": true,
+  "collapsible": true,
+  "pages": ["paper_2507.12440", "flare", "checkvla", "..."]
+}
