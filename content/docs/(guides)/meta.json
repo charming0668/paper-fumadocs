@@ -3,5 +3,5 @@
   "description": "论文阅读、科研方法、英语词汇与长期记忆方法",
   "defaultOpen": true,
   "collapsible": true,
-  "pages": ["memory-system", "ml-research-guide", "..."]
+  "pages": ["memory-system", "ml-research-guide", "ai-research-methodology", "..."]
 }
